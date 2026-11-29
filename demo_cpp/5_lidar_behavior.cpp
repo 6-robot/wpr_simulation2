@@ -24,7 +24,7 @@ void LidarCallback(const sensor_msgs::msg::LaserScan::SharedPtr msg)
     if (fMidDist < 1.5f)
     {
         vel_msg.angular.z = 0.3;
-        nCount = 100;
+        nCount = 30;
     }
     else
     {
